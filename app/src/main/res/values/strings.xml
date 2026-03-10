@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">RecipeRoot</string>
+    <string name="offline_mode">Offline Mode</string>
+    <string name="online_mode">Online Mode</string>
+</resources>

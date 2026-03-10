@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "684518166704",
+    "project_id": "reciperoot-809f7",
+    "storage_bucket": "reciperoot-809f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:684518166704:android:4b4b4c4b001b713700ab75",
+        "android_client_info": {
+          "package_name": "com.example.reciperoot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMdCRF4kXZ1_xZXKsToHL2cQrN9NDsikQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
